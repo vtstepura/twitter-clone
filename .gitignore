@@ -24,3 +24,5 @@
 
 /public/uploads
 
+config.bat
+node_modules
